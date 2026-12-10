@@ -43,11 +43,6 @@ The exceptions to license are as follows:
 
 == Screenshots ==
 
-* https://pixabay.com/en/man-reading-touchscreen-blog-791049/ - License CC0 Public Domain
-* https://pixabay.com/en/pen-tablet-technology-business-926313/ - License CC0 Public Domain
-* https://pixabay.com/en/navigation-car-drive-road-gps-1048294/ - License CC0 Public Domain
-* https://pixabay.com/en/coffee-coffee-mug-pen-mobile-phone-569178/ - License CC0 Public Domain
-* https://pixabay.com/en/fashion-beauty-model-portrait-girl-1063100/ - License CC0 Public Domain
 * Other images in the screenshot are self-created and all are under GPLv2 or later
 
 == Other Images ==
